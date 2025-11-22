@@ -11,7 +11,7 @@
 
 **Program:** Doctor of Business Administration (DBA) – Business Intelligence
 
-**Date:** November 12, 2025  
+**Date:** November 22, 2025  
 
 **Contact:** cmo98074@marymount.edu
 
